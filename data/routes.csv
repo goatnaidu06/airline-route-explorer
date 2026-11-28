@@ -1,0 +1,69 @@
+origin,destination,airline_code,airline,source_url,checked_on
+SFO,LAX,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAX,AA,American Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAX,DL,Delta Air Lines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAX,F9,Frontier Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAX,WN,Southwest Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAX,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SEA,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SEA,DL,Delta Air Lines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SEA,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAS,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAS,F9,Frontier Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAS,WN,Southwest Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,LAS,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DEN,F9,Frontier Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DEN,WN,Southwest Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DEN,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,ORD,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,ORD,AA,American Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,ORD,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,JFK,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,JFK,DL,Delta Air Lines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,JFK,B6,JetBlue,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,EWR,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,BOS,DL,Delta Air Lines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,BOS,B6,JetBlue,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,BOS,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,ATL,DL,Delta Air Lines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,ATL,WN,Southwest Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,ATL,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DFW,AA,American Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DFW,F9,Frontier Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DFW,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,IAH,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,PHX,AA,American Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,PHX,F9,Frontier Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,PHX,WN,Southwest Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,PHX,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SAN,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SAN,F9,Frontier Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SAN,WN,Southwest Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,SAN,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,HNL,AS,Alaska Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,HNL,HA,Hawaiian Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,HNL,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,MSP,DL,Delta Air Lines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,MSP,SY,Sun Country Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,MSP,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-united-states,2026-11-28
+SFO,DEL,AI,Air India,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,DXB,EK,Emirates,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,DOH,QR,Qatar Airways,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,SIN,SQ,Singapore Airlines,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,SIN,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,HND,NH,ANA,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,HND,JL,Japan Airlines,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,HND,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,TPE,CI,China Airlines,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,TPE,BR,EVA Air,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,TPE,JX,STARLUX,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,TPE,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-asia,2026-11-28
+SFO,LHR,BA,British Airways,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,LHR,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,LHR,VS,Virgin Atlantic,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,CDG,AF,Air France,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,CDG,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,FRA,LH,Lufthansa,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,FRA,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-europe-and-middle-east,2026-11-28
+SFO,MEX,AM,Aeromexico,https://www.flysfo.com/nonstop/where-we-fly-canada-mexico-and-americas,2026-11-28
+SFO,MEX,UA,United Airlines,https://www.flysfo.com/nonstop/where-we-fly-canada-mexico-and-americas,2026-11-28
